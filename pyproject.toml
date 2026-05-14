@@ -1,0 +1,13 @@
+[project]
+name = "fcagent-backend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "anthropic>=0.102.0",
+    "fastapi>=0.136.1",
+    "httpx>=0.28.1",
+    "openai>=2.36.0",
+    "uvicorn>=0.46.0",
+]
